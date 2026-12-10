@@ -1,0 +1,15 @@
+.shell { display: grid; grid-template-columns: 230px 1fr; min-height: 100vh; }
+.side { background: #14203a; color: #dfe5f5; display: flex; flex-direction: column; padding: 14px 10px; position: sticky; top: 0; height: 100vh; }
+.brand { font-weight: 700; font-size: 1.4rem; padding: 6px 10px 16px; }
+nav { display: flex; flex-direction: column; gap: 2px; flex: 1; }
+nav a { color: inherit; text-decoration: none; padding: 10px; border-radius: 6px; }
+nav a:hover { background: #ffffff14; } nav a.on { background: #2557d6; color: #fff; }
+.foot { display: flex; flex-direction: column; gap: 8px; padding: 10px; border-top: 1px solid #ffffff22; }
+.foot .muted { color: #9aa6c4; font-size: 12px; }
+.upd { background: transparent; color: #dfe5f5; border: 1px solid #ffffff44; } .upd.hot { background: #e8a317; color: #1d2433; border-color: #e8a317; font-weight: 600; }
+main { padding: 22px 28px; min-width: 0; }
+.notes { white-space: pre-wrap; max-height: 200px; overflow: auto; background: var(--bg); padding: 10px; border-radius: 6px; font: inherit; }
+.back { position: fixed; inset: 0; background: #0007; display: grid; place-items: center; z-index: 30; padding: 20px; }
+.modal { width: min(520px, 100%); margin: 0; }
+.toasts { position: fixed; right: 18px; bottom: 18px; display: flex; flex-direction: column; gap: 8px; z-index: 50; }
+.toast { background: #1f7a46; color: #fff; padding: 10px 14px; border-radius: 8px; box-shadow: 0 4px 14px #0004; max-width: 420px; } .toast.err { background: #c62f3e; }

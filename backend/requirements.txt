@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+platformdirs
+pywebview
+openpyxl
+reportlab
